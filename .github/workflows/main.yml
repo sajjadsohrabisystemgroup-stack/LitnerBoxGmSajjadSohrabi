@@ -25,7 +25,7 @@ jobs:
 
       - name: Build Windows Executable (.exe)
         run: |
-          pyinstaller --noconfirm --onefile --windowed --name "LitnerBoxSajjadSohrabi" leitner_tkinter.py
+          pyinstaller --noconfirm --onefile --windowed --clean --name "LitnerBoxSajjadSohrabi" leitner_tkinter.py
 
       - name: Upload Windows EXE Artifact
         uses: actions/upload-artifact@v4
